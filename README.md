@@ -48,8 +48,8 @@ from Tarteel's Quran Whisper models; the recordings never leave the phone.
 
 | File | Title | Download | Source | Licence |
 |---|---|---|---|---|
-| `asr-tiny-6bf07f27fe.zip` | Quran speech model (small) | 63.8 MB | tarteel-ai/whisper-tiny-ar-quran@c3d7e624af5c81bef25a10a2af3a5a84cb4dd0f0, int8 ONNX (tools/asr/make_asr_model.py) | Apache-2.0 |
-| `asr-base-20ebf0083e.zip` | Quran speech model (more accurate) | 107.5 MB | tarteel-ai/whisper-base-ar-quran@5c3c53fdf9272c4f6ee0bee09a1e5a4a615ee25c, int8 ONNX (tools/asr/make_asr_model.py) | Apache-2.0 |
+| `asr-tilawa-lite-056c9f512a.zip` | Quran speech model (small) | 24.7 MB | Tilawa v2 lite (tilawa.dev, github.com/yazinsai/tilawa), int8, heads trimmed for sherpa-onnx (tools/asr/make_tilawa.py) | CC-BY-4.0 |
+| `asr-tilawa-full-4defdb2b0f.zip` | Quran speech model (more accurate) | 67.8 MB | Tilawa v2 full (tilawa.dev, github.com/yazinsai/tilawa), int8, heads trimmed for sherpa-onnx (tools/asr/make_tilawa.py) | CC-BY-4.0 |
 
 Notes
 - Number coverage, gaps and missing translations of each hadith book are listed in the app

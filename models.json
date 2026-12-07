@@ -3,30 +3,30 @@
   "formatVersion": 1,
   "models": [
     {
-      "id": "asr.tiny",
-      "model": "tiny",
+      "id": "asr.tilawa-lite",
+      "model": "tilawa-lite",
       "title": "Quran speech model (small)",
       "titleUr": "تلاوت سننے کا ماڈل (چھوٹا)",
-      "source": "tarteel-ai/whisper-tiny-ar-quran@c3d7e624af5c81bef25a10a2af3a5a84cb4dd0f0, int8 ONNX (tools/asr/make_asr_model.py)",
-      "ramMb": 450,
-      "license": "Apache-2.0",
-      "file": "asr-tiny-6bf07f27fe.zip",
-      "zipBytes": 63820803,
-      "unpackedBytes": 63820287,
-      "sha256": "6bf07f27fe10be0c7e97ff355ef0fd1ce4e00449ca488418965edc4ba69f7a2c"
+      "source": "Tilawa v2 lite (tilawa.dev, github.com/yazinsai/tilawa), int8, heads trimmed for sherpa-onnx (tools/asr/make_tilawa.py)",
+      "ramMb": 250,
+      "license": "CC-BY-4.0",
+      "file": "asr-tilawa-lite-056c9f512a.zip",
+      "zipBytes": 24653602,
+      "unpackedBytes": 24653210,
+      "sha256": "056c9f512a4d0cba24c7be070a555c73c2fd939f0d1b13f66e1d2eb62870540f"
     },
     {
-      "id": "asr.base",
-      "model": "base",
+      "id": "asr.tilawa-full",
+      "model": "tilawa-full",
       "title": "Quran speech model (more accurate)",
       "titleUr": "تلاوت سننے کا ماڈل (زیادہ درست)",
-      "source": "tarteel-ai/whisper-base-ar-quran@5c3c53fdf9272c4f6ee0bee09a1e5a4a615ee25c, int8 ONNX (tools/asr/make_asr_model.py)",
-      "ramMb": 600,
-      "license": "Apache-2.0",
-      "file": "asr-base-20ebf0083e.zip",
-      "zipBytes": 107534264,
-      "unpackedBytes": 107533748,
-      "sha256": "20ebf0083ea321f056f81237e4176be3f386c259dfcf5a8f599748700dd36121"
+      "source": "Tilawa v2 full (tilawa.dev, github.com/yazinsai/tilawa), int8, heads trimmed for sherpa-onnx (tools/asr/make_tilawa.py)",
+      "ramMb": 400,
+      "license": "CC-BY-4.0",
+      "file": "asr-tilawa-full-4defdb2b0f.zip",
+      "zipBytes": 67762046,
+      "unpackedBytes": 67761654,
+      "sha256": "4defdb2b0f3abf6da1c709ca02766be9cde11a52a3cdc9a38cfa1aa6e93a83ea"
     }
   ]
 }
