@@ -39,6 +39,18 @@ Content database version 10 · 22 packs (files of older app versions stay in the
 | `hadith.bayhaqi-0bef7964d3.zip` | Sunan al-Kubra (Bayhaqi) | Imam Abu Bakr al-Bayhaqi | ar | 5.0 MB | Arabic, kitab / baab, isnad: [open-hadith-data by samt-qa](https://github.com/samt-qa/open-hadith-data/releases/download/v0.1.0/open-hadith-data-0.1.0.zip) v0.1.0 — **CC BY 4.0** (texts public domain) | pending |
 | `hadith.mishkat-72970bb281.zip` | Mishkat al-Masabih | Al-Khatib at-Tabrizi | ar + en | 1.4 MB | Arabic + English (sunnah.com) via AhmedBaset/hadith-json @ `70b83d6d21` — partial: sunnah.com has 4,428 of the book's about 6,285 ahadith; only those are included | pending |
 
+## Speech models (Hifz)
+
+The app's Hifz mode listens to the user's recitation offline. These models are listed in
+`models.json` (not `packs.json`, so older app versions do not see them); each zip holds
+`encoder.int8.onnx`, `decoder.int8.onnx`, `tokens.txt`, `LICENSE`, `NOTICE`. Converted to int8 ONNX
+from Tarteel's Quran Whisper models; the recordings never leave the phone.
+
+| File | Title | Download | Source | Licence |
+|---|---|---|---|---|
+| `asr-tiny-6bf07f27fe.zip` | Quran speech model (small) | 63.8 MB | tarteel-ai/whisper-tiny-ar-quran@c3d7e624af5c81bef25a10a2af3a5a84cb4dd0f0, int8 ONNX (tools/asr/make_asr_model.py) | Apache-2.0 |
+| `asr-base-20ebf0083e.zip` | Quran speech model (more accurate) | 107.5 MB | tarteel-ai/whisper-base-ar-quran@5c3c53fdf9272c4f6ee0bee09a1e5a4a615ee25c, int8 ONNX (tools/asr/make_asr_model.py) | Apache-2.0 |
+
 Notes
 - Number coverage, gaps and missing translations of each hadith book are listed in the app
   repository (`tools/data/hadith.json`, PLAN.md, release checklist B13–B17).
