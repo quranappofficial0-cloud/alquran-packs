@@ -1,7 +1,7 @@
 {
-  "_comment": "Written by tools/make_packs.py. Content packs: the app downloads <PACKS_BASE_URL><file>, checks sha256, unzips pack.db and copies its rows into the content database. Release builds get a copy with only 'approved' packs (tools/make_release_db.py).",
+  "_comment": "Written by tools/make_packs.py. Content packs: the app downloads <PACKS_BASE_URL><file>, checks sha256, unzips pack.db and copies its rows into the content database. Release builds get a copy with the packs that release-policy.json allows (tools/make_release_db.py).",
   "formatVersion": 1,
-  "contentDbVersion": 10,
+  "contentDbVersion": 11,
   "packs": [
     {
       "id": "translation.ur.mahmoodhasan",
@@ -471,6 +471,26 @@
         "hadith_kitab": 25,
         "hadith_bab": 25,
         "hadith": 4428
+      }
+    },
+    {
+      "id": "sharh.faizulbari",
+      "kind": "sharh",
+      "editionId": "faizulbari",
+      "language": "ar",
+      "title": "فیض الباری",
+      "titleEn": "Faiz-ul-Bari (Arabic)",
+      "author": "Allama Anwar Shah Kashmiri (amali), compiled by Maulana Badr-e-Alam Meerthi",
+      "version": "turath 98124 sha c0788c2027",
+      "status": "pending",
+      "license": "Kashmiri d. 1353/1933, Meerthi d. 1965; typed text from Maktaba Shamela (no reuse licence stated); edition: Dar al-Kutub al-Ilmiyya. Permission pending (app owner).",
+      "file": "sharh.faizulbari-1efb45ca93.zip",
+      "zipBytes": 2623543,
+      "dbBytes": 9953280,
+      "sha256": "1efb45ca939acab5d2a5b671b6ed9a876764943467dda8eddcfdbfc0c933ee79",
+      "collection": "bukhari",
+      "rows": {
+        "sharh": 4496
       }
     }
   ]
