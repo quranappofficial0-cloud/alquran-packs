@@ -12,7 +12,7 @@ Attribution: hadith books marked "open-hadith-data" use **open-hadith-data by sa
 https://github.com/samt-qa/open-hadith-data — CC BY 4.0** (structure, kitab / baab titles, isnad
 split); the hadith texts themselves are public domain.
 
-Content database version 11 · 23 packs (files of older app versions stay in the release).
+Content database version 11 · 24 packs (files of older app versions stay in the release).
 
 | File | Title | Author / translator | Languages | Download | Source | Licence |
 |---|---|---|---|---|---|---|
@@ -39,6 +39,7 @@ Content database version 11 · 23 packs (files of older app versions stay in the
 | `hadith.bayhaqi-0bef7964d3.zip` | Sunan al-Kubra (Bayhaqi) | Imam Abu Bakr al-Bayhaqi | ar | 5.0 MB | Arabic, kitab / baab, isnad: [open-hadith-data by samt-qa](https://github.com/samt-qa/open-hadith-data/releases/download/v0.1.0/open-hadith-data-0.1.0.zip) v0.1.0 — **CC BY 4.0** (texts public domain) | pending |
 | `hadith.mishkat-72970bb281.zip` | Mishkat al-Masabih | Al-Khatib at-Tabrizi | ar + en | 1.4 MB | Arabic + English (sunnah.com) via AhmedBaset/hadith-json @ `70b83d6d21` — partial: sunnah.com has 4,428 of the book's about 6,285 ahadith; only those are included | pending |
 | `sharh.faizulbari-1efb45ca93.zip` | Faiz-ul-Bari (Arabic) | Allama Anwar Shah Kashmiri (amali), compiled by Maulana Badr-e-Alam Meerthi | ar | 2.6 MB | [Maktaba Shamela (book 98124) via turath.io](https://shamela.ws/book/98124), Dar al-Kutub al-Ilmiyya, Beirut, 1st ed. 1426/2005, 6 vols (page numbers as printed); typed text, no OCR | pending |
+| `sharh.badhlulmajhood-1298b982ef.zip` | Badhl-ul-Majhood (Arabic) | Maulana Khalil Ahmad Saharanpuri | ar | 3.9 MB | [Maktaba Shamela (book 14601) via turath.io](https://shamela.ws/book/14601), Markaz al-Shaykh Abi al-Hasan al-Nadwi, India, 1st ed. 1427/2006, ed. Taqi al-Din al-Nadwi, 14 vols (page numbers as printed); typed text, no OCR | pending |
 
 ## Speech models (Hifz)
 

@@ -492,6 +492,26 @@
       "rows": {
         "sharh": 4496
       }
+    },
+    {
+      "id": "sharh.badhlulmajhood",
+      "kind": "sharh",
+      "editionId": "badhlulmajhood",
+      "language": "ar",
+      "title": "بذل المجہود",
+      "titleEn": "Badhl-ul-Majhood (Arabic)",
+      "author": "Maulana Khalil Ahmad Saharanpuri",
+      "version": "turath 14601 sha cc4d402241",
+      "status": "pending",
+      "license": "Saharanpuri d. 1346/1927; typed text from Maktaba Shamela (no reuse licence stated); the editor's introduction and footnotes (2006) are left out. Permission pending (app owner).",
+      "file": "sharh.badhlulmajhood-1298b982ef.zip",
+      "zipBytes": 3932838,
+      "dbBytes": 17039360,
+      "sha256": "1298b982efbd7501ea961bdbcf3e21d037f3b48713fe66c178b4a7ee33a3bc37",
+      "collection": "abudawud",
+      "rows": {
+        "sharh": 5124
+      }
     }
   ]
 }
