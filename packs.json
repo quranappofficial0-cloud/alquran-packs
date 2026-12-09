@@ -512,6 +512,26 @@
       "rows": {
         "sharh_scan": 1159
       }
+    },
+    {
+      "id": "sharhscan.tuhfatulalmai",
+      "kind": "sharhscan",
+      "editionId": "tuhfatulalmai",
+      "language": "ur",
+      "title": "تحفۃ الالمعی",
+      "titleEn": "Tuhfat-ul-Alma'i (Urdu)",
+      "author": "Mufti Saeed Ahmad Palanpuri",
+      "version": "index 3945",
+      "status": "pending",
+      "license": "Owner says written permission received 2026-12-09 (details to be recorded). Pending.",
+      "file": "sharhscan.tuhfatulalmai-44711dcfca.zip",
+      "zipBytes": 161343259,
+      "dbBytes": 241664,
+      "sha256": "44711dcfcadce8022f102a603eaebb4f9f81fde8236e99b8dd1f54ebfb92bd64",
+      "collection": "tirmidhi",
+      "rows": {
+        "sharh_scan": 3945
+      }
     }
   ]
 }

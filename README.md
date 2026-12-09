@@ -12,7 +12,7 @@ Attribution: hadith books marked "open-hadith-data" use **open-hadith-data by sa
 https://github.com/samt-qa/open-hadith-data — CC BY 4.0** (structure, kitab / baab titles, isnad
 split); the hadith texts themselves are public domain.
 
-Content database version 12 · 24 packs (files of older app versions stay in the release).
+Content database version 12 · 25 packs (files of older app versions stay in the release).
 
 | File | Title | Author / translator | Languages | Download | Source | Licence |
 |---|---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Content database version 12 · 24 packs (files of older app versions stay in the
 | `hadith.mishkat-72970bb281.zip` | Mishkat al-Masabih | Al-Khatib at-Tabrizi | ar + en | 1.4 MB | Arabic + English (sunnah.com) via AhmedBaset/hadith-json @ `70b83d6d21` — partial: sunnah.com has 4,428 of the book's about 6,285 ahadith; only those are included | pending |
 | `sharhscan.inaamulbari-29ce2354db.zip` | Inaam-ul-Bari (Urdu) | Mufti Muhammad Taqi Usmani | ur | 99.2 MB | Maktaba al-Hira, Karachi; page pictures of the printed book (vols 1, 3, 5, 7, 9, 11), no text | pending |
 | `sharhscan.darsetirmizi-00a025df1b.zip` | Dars-e-Tirmizi (Urdu) | Mufti Muhammad Taqi Usmani | ur | 58.7 MB | Maktaba Darul Uloom Karachi; page pictures of the printed book (vols 1, 2, 3), no text | pending |
+| `sharhscan.tuhfatulalmai-44711dcfca.zip` | Tuhfat-ul-Alma'i (Urdu) | Mufti Saeed Ahmad Palanpuri | ur | 161.3 MB | Zamzam Publishers / Maktaba Hijaz Deoband; page pictures of the printed book (vols 1, 2, 3, 4, 5, 6, 7, 8), no text | pending |
 
 ## Speech models (Hifz)
 
