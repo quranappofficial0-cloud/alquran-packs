@@ -474,46 +474,6 @@
       }
     },
     {
-      "id": "sharh.faizulbari",
-      "kind": "sharh",
-      "editionId": "faizulbari",
-      "language": "ar",
-      "title": "فیض الباری",
-      "titleEn": "Faiz-ul-Bari (Arabic)",
-      "author": "Allama Anwar Shah Kashmiri (amali), compiled by Maulana Badr-e-Alam Meerthi",
-      "version": "turath 98124 sha c0788c2027",
-      "status": "pending",
-      "license": "Kashmiri d. 1353/1933, Meerthi d. 1965; typed text from Maktaba Shamela (no reuse licence stated); edition: Dar al-Kutub al-Ilmiyya. Permission pending (app owner).",
-      "file": "sharh.faizulbari-1efb45ca93.zip",
-      "zipBytes": 2623543,
-      "dbBytes": 9953280,
-      "sha256": "1efb45ca939acab5d2a5b671b6ed9a876764943467dda8eddcfdbfc0c933ee79",
-      "collection": "bukhari",
-      "rows": {
-        "sharh": 4496
-      }
-    },
-    {
-      "id": "sharh.badhlulmajhood",
-      "kind": "sharh",
-      "editionId": "badhlulmajhood",
-      "language": "ar",
-      "title": "بذل المجہود",
-      "titleEn": "Badhl-ul-Majhood (Arabic)",
-      "author": "Maulana Khalil Ahmad Saharanpuri",
-      "version": "turath 14601 sha cc4d402241",
-      "status": "pending",
-      "license": "Saharanpuri d. 1346/1927; typed text from Maktaba Shamela (no reuse licence stated); the editor's introduction and footnotes (2006) are left out. Permission pending (app owner).",
-      "file": "sharh.badhlulmajhood-1298b982ef.zip",
-      "zipBytes": 3932838,
-      "dbBytes": 17039360,
-      "sha256": "1298b982efbd7501ea961bdbcf3e21d037f3b48713fe66c178b4a7ee33a3bc37",
-      "collection": "abudawud",
-      "rows": {
-        "sharh": 5124
-      }
-    },
-    {
       "id": "sharhscan.inaamulbari",
       "kind": "sharhscan",
       "editionId": "inaamulbari",
