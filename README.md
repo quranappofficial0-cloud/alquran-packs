@@ -1,7 +1,7 @@
 # Al Quran Kareem — content packs
 
 Downloadable content for the **Al Quran Kareem** Android app: translations, tafseers, hadith
-books. The app downloads `<file>` from release `packs-v1` of this repository, checks its SHA-256
+books and hadith commentaries (typed text, or page pictures of printed books). The app downloads `<file>` from release `packs-v1` of this repository, checks its SHA-256
 (listed in `packs.json`), unzips `pack.db` (an SQLite file with one edition) and uses it offline.
 
 **Licence status: every pack is `pending`.** The texts belong to their authors, translators and
@@ -12,7 +12,7 @@ Attribution: hadith books marked "open-hadith-data" use **open-hadith-data by sa
 https://github.com/samt-qa/open-hadith-data — CC BY 4.0** (structure, kitab / baab titles, isnad
 split); the hadith texts themselves are public domain.
 
-Content database version 11 · 24 packs (files of older app versions stay in the release).
+Content database version 12 · 26 packs (files of older app versions stay in the release).
 
 | File | Title | Author / translator | Languages | Download | Source | Licence |
 |---|---|---|---|---|---|---|
@@ -40,6 +40,8 @@ Content database version 11 · 24 packs (files of older app versions stay in the
 | `hadith.mishkat-72970bb281.zip` | Mishkat al-Masabih | Al-Khatib at-Tabrizi | ar + en | 1.4 MB | Arabic + English (sunnah.com) via AhmedBaset/hadith-json @ `70b83d6d21` — partial: sunnah.com has 4,428 of the book's about 6,285 ahadith; only those are included | pending |
 | `sharh.faizulbari-1efb45ca93.zip` | Faiz-ul-Bari (Arabic) | Allama Anwar Shah Kashmiri (amali), compiled by Maulana Badr-e-Alam Meerthi | ar | 2.6 MB | [Maktaba Shamela (book 98124) via turath.io](https://shamela.ws/book/98124), Dar al-Kutub al-Ilmiyya, Beirut, 1st ed. 1426/2005, 6 vols (page numbers as printed); typed text, no OCR | pending |
 | `sharh.badhlulmajhood-1298b982ef.zip` | Badhl-ul-Majhood (Arabic) | Maulana Khalil Ahmad Saharanpuri | ar | 3.9 MB | [Maktaba Shamela (book 14601) via turath.io](https://shamela.ws/book/14601), Markaz al-Shaykh Abi al-Hasan al-Nadwi, India, 1st ed. 1427/2006, ed. Taqi al-Din al-Nadwi, 14 vols (page numbers as printed); typed text, no OCR | pending |
+| `sharhscan.inaamulbari-29ce2354db.zip` | Inaam-ul-Bari (Urdu) | Mufti Muhammad Taqi Usmani | ur | 99.2 MB | Maktaba al-Hira, Karachi; page pictures of the printed book (vols 1, 3, 5, 7, 9, 11), no text | pending |
+| `sharhscan.darsetirmizi-00a025df1b.zip` | Dars-e-Tirmizi (Urdu) | Mufti Muhammad Taqi Usmani | ur | 58.7 MB | Maktaba Darul Uloom Karachi; page pictures of the printed book (vols 1, 2, 3), no text | pending |
 
 ## Speech models (Hifz)
 

@@ -1,7 +1,7 @@
 {
   "_comment": "Written by tools/make_packs.py. Content packs: the app downloads <PACKS_BASE_URL><file>, checks sha256, unzips pack.db and copies its rows into the content database. Release builds get a copy with the packs that release-policy.json allows (tools/make_release_db.py).",
   "formatVersion": 1,
-  "contentDbVersion": 11,
+  "contentDbVersion": 12,
   "packs": [
     {
       "id": "translation.ur.mahmoodhasan",
@@ -511,6 +511,46 @@
       "collection": "abudawud",
       "rows": {
         "sharh": 5124
+      }
+    },
+    {
+      "id": "sharhscan.inaamulbari",
+      "kind": "sharhscan",
+      "editionId": "inaamulbari",
+      "language": "ur",
+      "title": "انعام الباری",
+      "titleEn": "Inaam-ul-Bari (Urdu)",
+      "author": "Mufti Muhammad Taqi Usmani",
+      "version": "index 2471",
+      "status": "pending",
+      "license": "Owner says written permission received 2026-12-08 (details to be recorded). Pending.",
+      "file": "sharhscan.inaamulbari-29ce2354db.zip",
+      "zipBytes": 99188069,
+      "dbBytes": 151552,
+      "sha256": "29ce2354db283d6914660880dbb1726bd21bfc2065d0e00ddbab41b5dedfc003",
+      "collection": "bukhari",
+      "rows": {
+        "sharh_scan": 2471
+      }
+    },
+    {
+      "id": "sharhscan.darsetirmizi",
+      "kind": "sharhscan",
+      "editionId": "darsetirmizi",
+      "language": "ur",
+      "title": "درسِ ترمذی",
+      "titleEn": "Dars-e-Tirmizi (Urdu)",
+      "author": "Mufti Muhammad Taqi Usmani",
+      "version": "index 1159",
+      "status": "pending",
+      "license": "Owner says written permission received 2026-12-08 (details to be recorded). Pending.",
+      "file": "sharhscan.darsetirmizi-00a025df1b.zip",
+      "zipBytes": 58696038,
+      "dbBytes": 86016,
+      "sha256": "00a025df1b853b733f6fc9afbcdca5a5a7ca20f02b49dac5b05a4bfd1537e119",
+      "collection": "tirmidhi",
+      "rows": {
+        "sharh_scan": 1159
       }
     }
   ]
