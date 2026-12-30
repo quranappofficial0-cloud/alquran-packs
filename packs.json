@@ -532,6 +532,27 @@
       "rows": {
         "sharh_scan": 3945
       }
+    },
+    {
+      "id": "muntakhab.hadeethenc",
+      "kind": "muntakhab",
+      "editionId": "hadeethenc",
+      "language": "ur",
+      "title": "منتخب احادیث مع شرح",
+      "titleEn": "Selected Ahadith with Sharh",
+      "author": "HadeethEnc.com",
+      "version": "ur v1.36.0, en v1.25.0",
+      "status": "pending",
+      "license": "HadeethEnc.com terms: no change to the content, name the source and version, follow updates",
+      "file": "muntakhab.hadeethenc-89c275aa27.zip",
+      "zipBytes": 1217460,
+      "dbBytes": 5083136,
+      "sha256": "89c275aa274bc8a621ff11ceeb8e25b27b405df1cdd4e3405fea0253a941ff91",
+      "languages": "ar,ur,en",
+      "rows": {
+        "hadith": 735,
+        "topic": 5
+      }
     }
   ]
 }

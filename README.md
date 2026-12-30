@@ -12,7 +12,12 @@ Attribution: hadith books marked "open-hadith-data" use **open-hadith-data by sa
 https://github.com/samt-qa/open-hadith-data — CC BY 4.0** (structure, kitab / baab titles, isnad
 split); the hadith texts themselves are public domain.
 
-Content database version 12 · 25 packs (files of older app versions stay in the release).
+**Selected ahadith with sharh** come from the Encyclopedia of Translated Prophetic Hadiths,
+**HadeethEnc.com** (https://hadeethenc.com), under its terms for re-publishing: no modification,
+addition or deletion of the content; the publisher and source named; the version number mentioned;
+the latest version followed.
+
+Content database version 12 · 26 packs (files of older app versions stay in the release).
 
 | File | Title | Author / translator | Languages | Download | Source | Licence |
 |---|---|---|---|---|---|---|
@@ -41,6 +46,7 @@ Content database version 12 · 25 packs (files of older app versions stay in the
 | `sharhscan.inaamulbari-29ce2354db.zip` | Inaam-ul-Bari (Urdu) | Mufti Muhammad Taqi Usmani | ur | 99.2 MB | Maktaba al-Hira, Karachi; page pictures of the printed book (vols 1, 3, 5, 7, 9, 11), no text | pending |
 | `sharhscan.darsetirmizi-00a025df1b.zip` | Dars-e-Tirmizi (Urdu) | Mufti Muhammad Taqi Usmani | ur | 58.7 MB | Maktaba Darul Uloom Karachi; page pictures of the printed book (vols 1, 2, 3), no text | pending |
 | `sharhscan.tuhfatulalmai-44711dcfca.zip` | Tuhfat-ul-Alma'i (Urdu) | Mufti Saeed Ahmad Palanpuri | ur | 161.3 MB | Zamzam Publishers / Maktaba Hijaz Deoband; page pictures of the printed book (vols 1, 2, 3, 4, 5, 6, 7, 8), no text | pending |
+| `muntakhab.hadeethenc-89c275aa27.zip` | Selected Ahadith with Sharh | HadeethEnc.com | ar + ur + en | 1.2 MB | [HadeethEnc.com](https://hadeethenc.com) ur v1.36.0, en v1.25.0; chapters other than fiqh and aqeedah, texts unchanged | pending |
 
 ## Speech models (Hifz)
 
